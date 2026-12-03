@@ -75,7 +75,7 @@ export function Hero() {
         {/* Right Column: Rotating Dotted Tick-Mark Ring & Portrait / Emblem Apparatus */}
         <div className="lg:col-span-4 flex items-center justify-center relative py-6 sm:py-12 z-10">
           {/* Rotating Dotted Ring */}
-          <div className="absolute w-64 h-64 sm:w-80 sm:h-80 lg:w-[420px] lg:h-[420px] rounded-full border border-dashed border-[#5E625F]/40 animate-[spin_40s_linear_infinite] pointer-events-none z-0" />
+          <div className="absolute w-64 h-64 sm:w-80 sm:h-80 lg:w-[420px] lg:h-[420px] rounded-full border border-dashed border-[#5E625F]/55 animate-[spin_40s_linear_infinite] pointer-events-none z-0" />
           <div className="absolute w-56 h-56 sm:w-72 sm:h-72 lg:w-[360px] lg:h-[360px] rounded-full border border-[var(--border)] pointer-events-none z-0" />
 
           {/* Center Portrait / Graphic Frame */}
@@ -83,7 +83,7 @@ export function Hero() {
             style={{ y: yTransform }}
             className="w-56 h-56 sm:w-72 sm:h-72 lg:w-[340px] lg:h-[340px] rounded-full bg-[#1A1A1A] border-2 border-[var(--border)] p-2 sm:p-2.5 shadow-2xl relative overflow-hidden flex items-center justify-center group z-10"
           >
-            <div className="absolute inset-0 bg-gradient-to-tr from-[#9C502F]/20 via-transparent to-transparent opacity-60 group-hover:opacity-100 transition-opacity z-10 pointer-events-none" />
+            <div className="absolute inset-0 bg-gradient-to-tr from-[#9C502F]/30 via-transparent to-transparent opacity-60 group-hover:opacity-100 transition-opacity z-10 pointer-events-none" />
 
             <div className="w-full h-full rounded-full overflow-hidden relative border border-white/10 flex items-center justify-center bg-[#111] z-10">
               <Image

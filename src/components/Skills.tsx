@@ -62,7 +62,7 @@ export function Skills() {
                   setViewMode('focused');
                   setIsPaused(false);
                 }}
-                className={`px-3 py-1.5 flex items-center gap-1.5 transition-all cursor-pointer ${
+                className={`px-3 py-1.5 flex items-center gap-1.5 transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9C502F] ${
                   viewMode === 'focused'
                     ? 'bg-[#1F140E] border border-[#9C502F]/50 text-[#ECECEC] font-bold shadow-sm'
                     : 'text-[#808185] hover:text-[#ECECEC]'
@@ -77,7 +77,7 @@ export function Skills() {
                   setViewMode('all');
                   setIsPaused(true);
                 }}
-                className={`px-3 py-1.5 flex items-center gap-1.5 transition-all cursor-pointer ${
+                className={`px-3 py-1.5 flex items-center gap-1.5 transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9C502F] ${
                   viewMode === 'all'
                     ? 'bg-[#1F140E] border border-[#9C502F]/50 text-[#ECECEC] font-bold shadow-sm'
                     : 'text-[#808185] hover:text-[#ECECEC]'

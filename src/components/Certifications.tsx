@@ -62,7 +62,7 @@ export function Certifications() {
                       setActiveCertIndex(idx);
                     }
                   }}
-                  className="py-6 cursor-pointer group transition-colors focus:outline-none focus-visible:ring-1 focus-visible:ring-[#9C502F]"
+                  className="py-6 cursor-pointer group transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#9C502F]"
                 >
                   <div className="flex items-center justify-between gap-4">
                     <h3

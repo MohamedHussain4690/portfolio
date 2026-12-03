@@ -49,7 +49,7 @@ export function FAQ() {
                     toggleFaq(idx);
                   }
                 }}
-                className="py-8 group cursor-pointer transition-colors focus:outline-none focus-visible:ring-1 focus-visible:ring-[#9C502F]"
+                className="py-8 group cursor-pointer transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#9C502F]"
               >
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
 
